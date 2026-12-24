@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Cellblock 201 · Server 201 Community Hub</title>
+<meta name="description" content="Original community hub for Lands of Jail · Server 201 (HAV, SoA, ROF, NBD) — rules, strategies, 30-language support, Omar TV, VIP roster, gift codes, events & arcade.">
+<link rel="canonical" href="https://cellblock201.pages.dev/">
+<meta name="theme-color" content="#090b10">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cellblock 201">
+<meta property="og:title" content="Cellblock 201 · Server 201 Community Hub">
+<meta property="og:description" content="HAV, SoA, ROF & NBD hub for Lands of Jail Server 201 — live Server Time, Gift Codes, Omar TV, Riddles, VIP Roster & Multilingual Community Board.">
+<meta property="og:url" content="https://cellblock201.pages.dev/">
+<meta property="og:image" content="https://cellblock201.pages.dev/assets/hero-bg.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cellblock 201 · Server 201 Community Hub">
+<meta name="twitter:description" content="HAV, SoA, ROF & NBD hub for Lands of Jail Server 201 — live Server Time, Gift Codes, Omar TV, Riddles, VIP Roster & Multilingual Community Board.">
+<meta name="twitter:image" content="https://cellblock201.pages.dev/assets/hero-bg.jpg">
+<link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+<link rel="apple-touch-icon" href="./assets/hav-mascot.jpg">
+<link rel="manifest" href="./manifest.json">
+<link rel="dns-prefetch" href="https://fonts.googleapis.com">
+<link rel="dns-prefetch" href="https://fonts.gstatic.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="./css/app.css?v=2026.12.25.27">
+<link rel="stylesheet" href="./games/arcade.css?v=2026.12.25.27" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="./css/christmas.css?v=2026.12.25.27" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="./css/mobile-native.css?v=2026.12.25.27" media="(max-width: 768px)">
+<link rel="stylesheet" href="./css/desktop-3d.css?v=2026.12.25.27" media="(min-width: 1024px)">
+<link rel="stylesheet" href="./css/christmas-desktop.css?v=2026.12.25.27" media="print" onload="this.media='(min-width: 1024px)'">
+<style>html.cb201-launch-locked #app,html.cb201-launch-locked #roaming-duck,html.cb201-launch-locked #bod-flyby,html.cb201-launch-locked #ambient-canvas,html.cb201-launch-locked #desktop-3d-canvas,html.cb201-launch-locked #desktop-preloader,html.cb201-launch-locked #xmas-desk-snow-canvas{display:none!important;}</style>
+<script>(function(){try{var LOCK_ENABLED=true;if(!LOCK_ENABLED)return;if(Date.now()<Date.UTC(2026,11,25,2,0,0)){window.__CB201_LOCKED__=true;document.documentElement.classList.add("cb201-launch-locked");}}catch(e){}})();</script>
+</head>
+<body>
+<canvas id="ambient-canvas"></canvas>
+<div id="roaming-duck" data-edit-img="sprite-ducky" title="Click to eat Ducky!"><img src="./assets/ducky.png" alt="Ducky" loading="lazy" decoding="async" fetchpriority="low"></div>
+<div id="bod-flyby" data-edit-img="sprite-bod" title="Click to whip BOD!"><img src="./assets/bod.jpg" alt="BOD" loading="lazy" decoding="async" fetchpriority="low"></div>
+<div id="offline-banner" class="offline-banner" role="status" aria-live="polite" hidden></div>
+<div id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+<div id="modal-root"></div>
+<div id="confirm-root"></div>
+<button id="back-top-btn" class="back-top-btn" type="button" aria-label="Back to top" title="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<div id="app"><div style="min-height:100vh;background:#090b10;color:#eef3fb;font-family:system-ui,-apple-system,sans-serif;"><div style="height:64px;border-bottom:1px solid rgba(255,255,255,0.08);display:flex;align-items:center;padding:0 1.25rem;max-width:1180px;margin:0 auto;gap:0.75rem;"><div style="width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#ffe299,#c98a24);color:#090b10;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:0.9rem;">201</div><div style="font-weight:800;letter-spacing:0.02em;">Cellblock 201</div></div></div></div>
+<audio id="bg-anthem" src="./assets/server201-anthem.mp3?v=2" loop preload="none"></audio>
+
+<script defer src="./js/core/config.js?v=2026.12.25.27"></script>
+<script defer src="./js/features/launch-lock.js?v=2026.12.25.27"></script>
+<script defer src="./js/core/utils.js?v=2026.12.25.27"></script>
+<script defer src="./js/core/i18n.js?v=2026.12.25.27"></script>
+<script defer src="./js/core/ui.js?v=2026.12.25.27"></script>
+<script defer src="./js/core/api.js?v=2026.12.25.27"></script>
+<script defer src="./js/core/seed-data.js?v=2026.12.25.27"></script>
+<script defer src="./js/core/store.js?v=2026.12.25.27"></script>
+<script defer src="./js/core/router.js?v=2026.12.25.27"></script>
+<script defer src="./js/core/content-tokens.js?v=2026.12.25.27"></script>
+<script defer src="./js/features/recovery.js?v=2026.12.25.27"></script>
+<script defer src="./js/pages/hub.js?v=2026.12.25.27"></script>
+<script defer src="./js/pages/polls.js?v=2026.12.25.27"></script>
+<script defer src="./js/pages/board.js?v=2026.12.25.27"></script>
+<script defer src="./js/pages/gallery.js?v=2026.12.25.27"></script>
+<script defer src="./js/pages/alliances.js?v=2026.12.25.27"></script>
+<script defer src="./js/pages/utility.js?v=2026.12.25.27"></script>
+<script defer src="./js/pages/omar.js?v=2026.12.25.27"></script>
+<script defer src="./js/pages/vip-auth.js?v=2026.12.25.27"></script>
+<script defer src="./js/pages/roster.js?v=2026.12.25.27"></script>
+<script defer src="./games/shell.js?v=2026.12.25.27"></script>
+<script defer src="./games/duck-hunt.js?v=2026.12.25.27"></script>
+<script defer src="./games/memory.js?v=2026.12.25.27"></script>
+<script defer src="./games/trivia.js?v=2026.12.25.27"></script>
+<script defer src="./games/court.js?v=2026.12.25.27"></script>
+<script defer src="./games/whoami.js?v=2026.12.25.27"></script>
+<script defer src="./js/fx/mascots.js?v=2026.12.25.27"></script>
+<script defer src="./js/features/admin-core.js?v=2026.12.25.27"></script>
+<script defer src="./js/admin/admin-modals.js?v=2026.12.25.27"></script>
+<script defer src="./js/admin/admin-hub.js?v=2026.12.25.27"></script>
+<script defer src="./js/features/news.js?v=2026.12.25.27"></script>
+<script defer src="./js/features/christmas.js?v=2026.12.25.27"></script>
+<script defer src="./js/fx/quiz.js?v=2026.12.25.27"></script>
+<script defer src="./js/fx/mobile-ux.js?v=2026.12.25.27"></script>
+<script defer src="./js/fx/desktop-3d.js?v=2026.12.25.27"></script>
+<script defer src="./js/features/christmas-desktop-fx.js?v=2026.12.25.27"></script>
+<script defer src="./js/app.js?v=2026.12.25.27"></script>
+</body>
+</html>

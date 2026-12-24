@@ -1,0 +1,25 @@
+{
+  "name": "Cellblock 201 — Server 201 Community Hub",
+  "short_name": "Cellblock 201",
+  "description": "Original community hub for Lands of Jail · Server 201 (HAV, SoA, ROF, NBD) — Chronicles Newsroom, 30-language support, Omar TV, VIP Roster, Events, Gift Codes & Arcade.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/hav-mascot.jpg",
+      "sizes": "420x420",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

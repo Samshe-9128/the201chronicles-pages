@@ -1,0 +1,17 @@
+name = "cellblock201"
+pages_build_output_dir = "public"
+compatibility_date = "2026-12-01"
+
+# 1) Create D1:  npx wrangler d1 create cellblock201-db
+# 2) Run schema: npx wrangler d1 execute cellblock201-db --remote --file=schema.sql
+# 3) Paste database_id below and uncomment:
+[[d1_databases]]
+binding = "DB"
+database_name = "cellblock201-db"
+database_id = "0e8faeb8-4344-4156-9c4d-e2053d297eb6"
+
+# 4) Create R2 bucket for gallery poster uploads:
+#    npx wrangler r2 bucket create cellblock201-media
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "cellblock201-media"

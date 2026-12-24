@@ -1,0 +1,11 @@
+node_modules/
+.wrangler/
+.dev.vars
+Microsoft/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.zip
+*.tmp
+*.bak

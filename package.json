@@ -1,0 +1,15 @@
+{
+  "name": "cellblock-201-hub",
+  "version": "2.2.0",
+  "private": true,
+  "description": "Cellblock 201 — Original Community Hub & Chronicles for Lands of Jail · Server 201 (Cloudflare Pages + D1 + R2)",
+  "scripts": {
+    "dev": "npx wrangler pages dev public --port=8788",
+    "db:init:local": "npx wrangler d1 execute cellblock201-db --local --file=./schema.sql",
+    "db:init:remote": "npx wrangler d1 execute cellblock201-db --remote --file=./schema.sql",
+    "deploy": "npx wrangler pages deploy public --branch=main",
+    "check": "node --check config/api-config.js && node --check server/db.js && node --check server/auth.js && node --check server/validators.js && node --check server/routes/public.js && node --check server/routes/auth.js && node --check server/routes/admin.js && node --check functions/api/[[path]].js && node --check scripts/check-locales.cjs && node --check scripts/check-mobile-ui.mjs && node --check scripts/check-e2e-clicks.mjs && node --check public/sw.js && node --check public/js/core/config.js && node --check public/js/core/utils.js && node --check public/js/core/i18n.js && node --check public/js/core/ui.js && node --check public/js/core/api.js && node --check public/js/core/seed-data.js && node --check public/js/core/store.js && node --check public/js/core/router.js && node --check public/js/core/content-tokens.js && node --check public/js/features/launch-lock.js && node --check public/js/features/recovery.js && node --check public/js/pages/hub.js && node --check public/js/pages/polls.js && node --check public/js/pages/board.js && node --check public/js/pages/gallery.js && node --check public/js/pages/alliances.js && node --check public/js/pages/utility.js && node --check public/js/pages/omar.js && node --check public/js/pages/vip-auth.js && node --check public/js/pages/roster.js && node --check public/games/shell.js && node --check public/games/duck-hunt.js && node --check public/games/memory.js && node --check public/games/trivia.js && node --check public/games/court.js && node --check public/games/whoami.js && node --check public/js/fx/mascots.js && node --check public/js/features/admin-core.js && node --check public/js/admin/admin-modals.js && node --check public/js/admin/admin-hub.js && node --check public/js/features/news.js && node --check public/js/features/christmas.js && node --check public/js/fx/quiz.js && node --check public/js/fx/mobile-ux.js && node --check public/js/fx/desktop-3d.js && node --check public/js/features/christmas-desktop-fx.js && node --check public/js/app.js && node scripts/check-locales.cjs",
+    "check:mobile": "node scripts/check-mobile-ui.mjs",
+    "check:e2e": "node scripts/check-e2e-clicks.mjs"
+  }
+}
